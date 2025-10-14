@@ -6,7 +6,7 @@ t = linspace(-pi, pi, 1000);
 T = 2*pi;
 w0 = 2*pi/T;
 
-f = @(t) t.^3;   % Nueva función f(t) = t^3
+f = @(t) t.^3;
 ft = f(t);
 
 N_values = [1, 2, 3, 5, 10, 15, 50, 200];
@@ -19,7 +19,6 @@ for k = 1:length(N_values)
         if n == 0
             cn = 0;
         else
-            % Coeficiente de Fourier complejo para f(t) = t^3
             cn = 1i * (-1)^n * (pi^2 * n^2 - 6) / (n^3);
         endif
 
